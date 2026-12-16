@@ -8,7 +8,7 @@ Online: Play Online > Create room > Copy invite link. The guest picks a fighter 
 - Player 1: F = Shoot / Action, G = Light Attack, H = Heavy Attack, T = Grab.
 - Player 2 (local): J = Shoot / Action, L = Light Attack, ; = Heavy Attack, ' = Grab.
 - Gamepad: X = Shoot / Action, B = Light Attack, Y = Heavy Attack, LB = Grab (Xbox-style labels).
-- Touch: use the separate Shoot, Jump, Light, Heavy and Grab buttons.
+- Touch: drag the left joystick to move; release it to stop. The right side has separate Shoot, Jump, Light, Heavy and Grab buttons.
 - With the ball, hold Shoot and release in green. Defense shrinks the green window. Tap Shoot in the air near the rim to dunk.
 - Tap Light for a quick attack. Hold Heavy and release in gold for a perfect heavy. Heavy has a longer cooldown. Grab works up close on the ground.
 - Jump into a shot just before it reaches your raised hand. Jump again in the air for recovery.
