@@ -1,0 +1,22 @@
+RIM OUT    /    TWO BUTTONS
+
+Open Rim Out.html in Safari or Chrome. Pick a player, press Tab to
+choose your rival, then press Enter. Esc pauses.
+
+                MOVE             JUMP          ACTION
+Player 1        A / D            Space         F
+Player 2        Left / Right     K             J
+Gamepad         Stick            A             X
+
+Tap Jump again in the air to get back on the roof.
+
+Tap Action to hit up close or use a signature farther away.
+Hold and release up close to launch a rival.
+
+Touch the ball and tap Action to shoot. Jump near the far rim and
+tap to dunk. A basket powers your next attack automatically.
+
+Knock your rival off the roof to win. More damage sends them farther.
+
+Personal, noncommercial fan game. Music and cues by Suno.
+https://suno.com/song/5c9d42ff-5957-4204-b347-9ff6156ce115
