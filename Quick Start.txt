@@ -1,22 +1,19 @@
-RIM OUT    /    TWO BUTTONS
+RIM OUT    /    BLACKTOP AT DUSK
 
 Open Rim Out.html in Safari or Chrome. Pick a player, press Tab to
 choose your rival, then press Enter. Esc pauses.
 
-                MOVE             JUMP          ACTION
-Player 1        A / D            Space         F
-Player 2        Left / Right     K             J
-Gamepad         Stick            A             X
+First to 5 points or 3 knockouts wins. Each basket or dunk gives you
+one point and Heat. Send your rival off the roof to earn a knockout.
 
-Tap Jump again in the air to get back on the roof.
+Player 1    WASD to move and aim, Space to jump, E to shoot, Q to grab
+            Left click for light, hold and release right click for heavy
+Player 2    Arrows to move, K to jump, J to shoot, ' to grab
+            L for light, semicolon for heavy
 
-Tap Action to hit up close or use a signature farther away.
-Hold and release up close to launch a rival.
-
-Touch the ball and tap Action to shoot. Jump near the far rim and
-tap to dunk. A basket powers your next attack automatically.
-
-Knock your rival off the roof to win. More damage sends them farther.
+Release Shoot in green. Jump near the far rim and tap Shoot to dunk.
+Stand in front of your own rim to block automatically.
+Jump again in the air to get back on the roof.
 
 Personal, noncommercial fan game. Music and cues by Suno.
 https://suno.com/song/5c9d42ff-5957-4204-b347-9ff6156ce115
