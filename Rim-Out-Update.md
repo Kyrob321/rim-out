@@ -1,6 +1,6 @@
 # Rim Out: Blacktop at Dusk
 
-Play: https://rim-out.fernycod256.chatgpt.site/
+Play: https://kyrob321.github.io/rim-out/
 
 Online: Play Online > Create room > Copy invite link. The guest picks a fighter and presses I’m ready; the host starts. Both players should refresh before joining if they already have a game tab open.
 
@@ -17,3 +17,8 @@ Online: Play Online > Create room > Copy invite link. The guest picks a fighter 
 - Jump into a shot just before it reaches your raised hand. Jump again in the air for recovery.
 
 The site/ folder contains the browser build and assets. To play solo locally, serve site/ as static HTML (for example, run python3 -m http.server from that folder). The browser game uses the separate hosted match relay for online invitations; that relay's source is in relay/. The original game was distributed as a personal, noncommercial fan game.
+
+## Finishers
+Release Heavy in gold. A perfect hit that brings the opponent to 80% or more gets an extra launch boost. Grabs get that boost at 132%. Repeating the same attack reduces its power. A fiery ring-out sends the opponent into the skyline. Reduced motion skips the flight.
+
+Curry pops opponents up quickly. Klay throws low. SGA and Kobe reverse the throw direction. Jordan sets up aerial follow-ups. LeBron carries opponents forward. Shaq has the hardest slam. Wemby launches high.
