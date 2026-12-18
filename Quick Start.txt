@@ -11,7 +11,7 @@ Player 1    WASD to move and aim, Space to jump, E to shoot, Q to grab
 Player 2    Arrows to move, K to jump, J to shoot, ' to grab
             L for light, semicolon for heavy
 
-Release Shoot in green. Jump near the far rim and tap Shoot to dunk.
+Release Shoot in green. Run at the far rim and tap Shoot to dunk.
 Stand in front of your own rim to block automatically.
 Jump again in the air to get back on the roof.
 
